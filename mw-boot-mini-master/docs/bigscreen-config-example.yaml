@@ -1,0 +1,10 @@
+# ==================== Neo4j 图数据库配置 ====================
+# Neo4j HTTP API 地址（去掉末尾的 /browser）
+neo4j:
+  api-url: http://10.62.11.15:7474  # Neo4j Browser 地址
+  username: neo4j                      # Neo4j 用户名
+  password: your_password              # Neo4j 密码
+  database: neo4j                      # Neo4j 数据库名称（默认 neo4j）
+
+# 注意：Neo4j 需要在配置文件中启用 HTTP API 访问（默认已开启）
+# 如果遇到 401 认证错误，请检查 Neo4j 的认证配置

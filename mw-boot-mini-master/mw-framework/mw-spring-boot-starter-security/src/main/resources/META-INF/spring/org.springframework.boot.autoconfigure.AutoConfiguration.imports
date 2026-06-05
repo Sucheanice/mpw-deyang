@@ -1,0 +1,3 @@
+cn.ccyy.mappingwisdom.framework.security.config.MwSecurityAutoConfiguration
+cn.ccyy.mappingwisdom.framework.security.config.MwWebSecurityConfigurerAdapter
+cn.ccyy.mappingwisdom.framework.operatelog.config.MwOperateLogConfiguration

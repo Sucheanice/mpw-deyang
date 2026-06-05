@@ -1,0 +1,2 @@
+cn.ccyy.mappingwisdom.framework.redis.config.MwRedisAutoConfiguration
+cn.ccyy.mappingwisdom.framework.redis.config.MwCacheAutoConfiguration

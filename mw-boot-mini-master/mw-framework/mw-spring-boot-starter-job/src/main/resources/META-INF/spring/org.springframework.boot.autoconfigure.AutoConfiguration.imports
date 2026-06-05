@@ -1,0 +1,2 @@
+cn.ccyy.mappingwisdom.framework.quartz.config.MwQuartzAutoConfiguration
+cn.ccyy.mappingwisdom.framework.quartz.config.MwAsyncAutoConfiguration

@@ -1,0 +1,7 @@
+cn.ccyy.mappingwisdom.framework.apilog.config.MwApiLogAutoConfiguration
+cn.ccyy.mappingwisdom.framework.jackson.config.MwJacksonAutoConfiguration
+cn.ccyy.mappingwisdom.framework.swagger.config.MwSwaggerAutoConfiguration
+cn.ccyy.mappingwisdom.framework.web.config.MwWebAutoConfiguration
+cn.ccyy.mappingwisdom.framework.xss.config.MwXssAutoConfiguration
+cn.ccyy.mappingwisdom.framework.banner.config.MwBannerAutoConfiguration
+cn.ccyy.mappingwisdom.framework.encrypt.config.MwApiEncryptAutoConfiguration

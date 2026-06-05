@@ -1,0 +1,32 @@
+# Environment files (contain credentials)
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+LOG_FILE_IS_UNDEFINED
+
+# Data
+data/
+"KnowledgeBase.Web rev/"
+
+# Jupyter
+*.ipynb
+!**/*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 项目文档和笔记（不需要提交）
+项目功能设计/
+问题清单/
+前端视觉效果/

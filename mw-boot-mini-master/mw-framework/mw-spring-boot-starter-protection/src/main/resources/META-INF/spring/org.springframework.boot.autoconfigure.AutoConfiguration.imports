@@ -1,0 +1,4 @@
+cn.ccyy.mappingwisdom.framework.idempotent.config.MwIdempotentConfiguration
+cn.ccyy.mappingwisdom.framework.lock4j.config.MwLock4jConfiguration
+cn.ccyy.mappingwisdom.framework.ratelimiter.config.MwRateLimiterConfiguration
+cn.ccyy.mappingwisdom.framework.signature.config.MwApiSignatureAutoConfiguration

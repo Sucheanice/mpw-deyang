@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <parent>
+        <groupId>cn.ccyy.mappingwisdom</groupId>
+        <artifactId>mw</artifactId>
+        <version>${revision}</version>
+    </parent>
+
+    <modelVersion>4.0.0</modelVersion>
+    <artifactId>mw-module-aiagent</artifactId>
+    <packaging>jar</packaging>
+
+    <name>${project.artifactId}</name>
+    <description>
+        aiagent 模块下，主要存放 AI 智能代理 / OCR 相关的业务能力，
+        例如：AI 任务编排、模型调用、结果管理等，作为上层业务的能力底座。
+    </description>
+
+    <dependencies>
+        <!-- 依赖基础设施模块 -->
+        <dependency>
+            <groupId>cn.ccyy.mappingwisdom</groupId>
+            <artifactId>mw-module-infra</artifactId>
+            <version>${revision}</version>
+        </dependency>
+
+        <!-- 业务组件 -->
+        <dependency>
+            <groupId>cn.ccyy.mappingwisdom</groupId>
+            <artifactId>mw-spring-boot-starter-biz-data-permission</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>cn.ccyy.mappingwisdom</groupId>
+            <artifactId>mw-spring-boot-starter-biz-ip</artifactId>
+        </dependency>
+
+        <!-- Web 相关 -->
+        <dependency>
+            <groupId>cn.ccyy.mappingwisdom</groupId>
+            <artifactId>mw-spring-boot-starter-security</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-validation</artifactId>
+        </dependency>
+
+        <!-- DB 相关 -->
+        <dependency>
+            <groupId>cn.ccyy.mappingwisdom</groupId>
+            <artifactId>mw-spring-boot-starter-mybatis</artifactId>
+        </dependency>
+        <!-- PostgreSQL 驱动（用于连接 Dify 数据库） -->
+        <dependency>
+            <groupId>org.postgresql</groupId>
+            <artifactId>postgresql</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>cn.ccyy.mappingwisdom</groupId>
+            <artifactId>mw-spring-boot-starter-redis</artifactId>
+        </dependency>
+
+        <!-- Job 定时任务相关 -->
+        <dependency>
+            <groupId>cn.ccyy.mappingwisdom</groupId>
+            <artifactId>mw-spring-boot-starter-job</artifactId>
+        </dependency>
+
+        <!-- 消息队列相关 -->
+        <dependency>
+            <groupId>cn.ccyy.mappingwisdom</groupId>
+            <artifactId>mw-spring-boot-starter-mq</artifactId>
+        </dependency>
+
+        <!-- 工具类相关（如 Excel 导入导出） -->
+        <dependency>
+            <groupId>cn.ccyy.mappingwisdom</groupId>
+            <artifactId>mw-spring-boot-starter-excel</artifactId>
+        </dependency>
+
+        <!-- Servlet API（用于 HttpServletResponse） -->
+        <dependency>
+            <groupId>javax.servlet</groupId>
+            <artifactId>javax.servlet-api</artifactId>
+            <scope>provided</scope>
+        </dependency>
+
+        <!-- WebFlux（用于流式 HTTP 请求，如 SSE） -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-webflux</artifactId>
+        </dependency>
+
+        <!-- 如后续需要接入第三方平台（如微信 / JustAuth 等），
+             可参考 mw-module-system 模块的 pom 配置按需补充依赖。 -->
+
+    </dependencies>
+
+</project>
+

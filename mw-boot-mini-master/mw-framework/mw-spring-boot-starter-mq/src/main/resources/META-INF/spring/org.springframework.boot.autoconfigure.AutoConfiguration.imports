@@ -1,0 +1,3 @@
+cn.ccyy.mappingwisdom.framework.mq.redis.config.MwRedisMQProducerAutoConfiguration
+cn.ccyy.mappingwisdom.framework.mq.redis.config.MwRedisMQConsumerAutoConfiguration
+cn.ccyy.mappingwisdom.framework.mq.rabbitmq.config.MwRabbitMQAutoConfiguration

@@ -1,0 +1,3 @@
+cn.ccyy.mappingwisdom.framework.datasource.config.MwDataSourceAutoConfiguration
+cn.ccyy.mappingwisdom.framework.mybatis.config.MwMybatisAutoConfiguration
+cn.ccyy.mappingwisdom.framework.translate.config.MwTranslateAutoConfiguration
